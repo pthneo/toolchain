@@ -1,0 +1,7 @@
+version: '3.50.0'
+silent: true
+tasks:
+  default:
+    desc: Starts the local development environment, and launches the application.
+    cmds:
+      - bun dev
