@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "check": "ultracite check",
+    "fix": "ultracite fix"
+  }
+}

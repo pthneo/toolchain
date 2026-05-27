@@ -1,0 +1,13 @@
+{
+  "name": "toolchain",
+  "version": "1.0.0",
+  "packageManager": "bun",
+  "private": true,
+  "scripts": {
+    "build": "doppler run -- turbo build",
+    "dev": "doppler run -- portless",
+    "check": "turbo check",
+    "fix": "turbo fix"
+  },
+  "workspaces": ["apps/*", "packages/*"]
+}
