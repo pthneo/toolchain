@@ -32,10 +32,12 @@
       },
       "correctness": {
         "useExhaustiveDependencies": "off",
-        "useImportExtensions": "off"
+        "useImportExtensions": "off",
+        "noUnresolvedImports": "off"
       },
       "style": {
         "noNonNullAssertion": "off",
+        "noNestedTernary": "off",
         "useConsistentTypeDefinitions": {
           "level": "error",
           "options": {

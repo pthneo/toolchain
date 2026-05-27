@@ -1,8 +1,14 @@
 {
   "scripts": {
-    "dev": "vite",
+    "up": "vite",
+    "dev": "portless",
     "build": "vite build",
     "check": "ultracite check",
     "fix": "ultracite fix"
+  },
+  "portless": {
+    "name": "toolchain",
+    "script": "up",
+    "proxy": true
   }
 }

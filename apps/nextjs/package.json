@@ -1,8 +1,14 @@
 {
   "scripts": {
-    "dev": "next dev",
+    "up": "next dev",
+    "dev": "portless",
     "build": "next build",
     "check": "ultracite check",
     "fix": "ultracite fix"
+  },
+  "portless": {
+    "name": "toolchain",
+    "script": "up",
+    "proxy": true
   }
 }

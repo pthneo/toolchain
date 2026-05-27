@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "build": "doppler run -- turbo build",
-    "dev": "doppler run -- portless",
+    "dev": "doppler run -- turbo dev",
     "check": "turbo check",
     "fix": "turbo fix"
   },

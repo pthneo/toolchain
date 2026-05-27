@@ -1,8 +1,14 @@
 {
   "scripts": {
-    "dev": "bun run --hot src/index.ts",
+    "up": "bun run --hot src/index.ts",
+    "dev": "portless",
     "build": "bun build src/index.ts --outdir dist --target bun",
     "check": "ultracite check",
     "fix": "ultracite fix"
+  },
+  "portless": {
+    "name": "toolchain",
+    "script": "up",
+    "proxy": true
   }
 }
