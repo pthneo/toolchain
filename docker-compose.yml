@@ -1,1 +1,29 @@
+services:
+  database:
+    container_name: database
+    image: postgres:19
+    volumes:
+      - ./extensions.sql:/docker-entrypoint-initdb.d/extensions.sql
+      - database:/var/lib/postgresql
+    restart: unless-stopped
+    networks:
+      - network
 
+  app:
+    container_name: app
+    build:
+      context: ./apps/hono
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    networks:
+      - network
+    depends_on:
+      - database
+
+volumes:
+  database:
+
+networks:
+  network:
+    driver: bridge
